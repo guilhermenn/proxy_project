@@ -1,0 +1,291 @@
+scenario,split,cls,source,family,rank_band,n,n_etld1
+random,heldout_dga,dga,dga_reimpl,necurs,,500,500
+random,heldout_dga,dga,dga_reimpl,qakbot,,500,500
+random,heldout_dga,dga,dga_reimpl,suppobox,,500,500
+random,test,benign,majestic,benign,1-10000,1,1
+random,test,benign,majestic,benign,100001-1000000,778,778
+random,test,benign,majestic,benign,10001-100000,1,1
+random,test,benign,tranco,benign,1-10000,1618,1618
+random,test,benign,tranco,benign,100001-1000000,800,800
+random,test,benign,tranco,benign,10001-100000,793,793
+random,test,dga,dga_reimpl,banjori,,66,66
+random,test,dga,dga_reimpl,chinad,,79,79
+random,test,dga,dga_reimpl,corebot,,128,128
+random,test,dga,dga_reimpl,dircrypt,,81,81
+random,test,dga,dga_reimpl,ramdo,,120,120
+random,test,dga,dga_reimpl,simda,,100,100
+random,test,dga,dga_reimpl,symmi,,102,102
+random,test,dga,dga_reimpl,tinba,,92,92
+random,test,malware,urlhaus_mirror,unknown,,401,375
+random,test,phishing,openphish,unknown,,18,18
+random,test,phishing,phishtank,ABSA Bank,,1,1
+random,test,phishing,phishtank,AEON Card,,1,1
+random,test,phishing,phishtank,AT&amp;T,,2,2
+random,test,phishing,phishtank,Adobe,,4,3
+random,test,phishing,phishtank,Allegro,,91,83
+random,test,phishing,phishtank,Amazon.com,,18,18
+random,test,phishing,phishtank,Apple,,5,5
+random,test,phishing,phishtank,Bank of America Corporation,,2,2
+random,test,phishing,phishtank,Bradesco,,2,2
+random,test,phishing,phishtank,British Telecom,,1,1
+random,test,phishing,phishtank,Comcast,,2,2
+random,test,phishing,phishtank,Delta Air Lines,,1,1
+random,test,phishing,phishtank,Development Bank of Singapore,,1,1
+random,test,phishing,phishtank,Dropbox,,1,1
+random,test,phishing,phishtank,Facebook,,89,6
+random,test,phishing,phishtank,Google,,2,2
+random,test,phishing,phishtank,HSBC Group,,1,1
+random,test,phishing,phishtank,Hotmail,,1,1
+random,test,phishing,phishtank,ING Direct,,1,1
+random,test,phishing,phishtank,Interactive Brokers,,1,1
+random,test,phishing,phishtank,Internal Revenue Service,,11,11
+random,test,phishing,phishtank,JPMorgan Chase and Co.,,3,3
+random,test,phishing,phishtank,Microsoft,,5,5
+random,test,phishing,phishtank,Netflix,,4,4
+random,test,phishing,phishtank,Other,,975,929
+random,test,phishing,phishtank,PayPal,,1,1
+random,test,phishing,phishtank,Rakuten,,1,1
+random,test,phishing,phishtank,SociÃ©tÃ© GÃ©nÃ©rale,,2,2
+random,test,phishing,phishtank,Sumitomo Mitsui Banking Corporation,,2,2
+random,test,phishing,phishtank,WeTransfer,,1,1
+random,test,phishing,phishtank,"eBay, Inc.",,2,2
+random,train,benign,majestic,benign,1-10000,2,2
+random,train,benign,majestic,benign,100001-1000000,2651,2651
+random,train,benign,majestic,benign,10001-100000,6,6
+random,train,benign,tranco,benign,1-10000,5126,5126
+random,train,benign,tranco,benign,100001-1000000,2612,2612
+random,train,benign,tranco,benign,10001-100000,2576,2576
+random,train,dga,dga_reimpl,banjori,,229,229
+random,train,dga,dga_reimpl,chinad,,341,341
+random,train,dga,dga_reimpl,corebot,,301,301
+random,train,dga,dga_reimpl,dircrypt,,329,329
+random,train,dga,dga_reimpl,ramdo,,314,314
+random,train,dga,dga_reimpl,simda,,324,324
+random,train,dga,dga_reimpl,symmi,,324,324
+random,train,dga,dga_reimpl,tinba,,332,332
+random,train,malware,urlhaus_mirror,unknown,,1425,1221
+random,train,phishing,openphish,unknown,,92,90
+random,train,phishing,phishtank,AEON Card,,1,1
+random,train,phishing,phishtank,AT&amp;T,,11,9
+random,train,phishing,phishtank,AbonnÃ© Free Mobile,,2,2
+random,train,phishing,phishtank,Adobe,,9,9
+random,train,phishing,phishtank,Allegro,,346,316
+random,train,phishing,phishtank,Amazon.com,,44,43
+random,train,phishing,phishtank,American Express,,6,6
+random,train,phishing,phishtank,Apple,,4,4
+random,train,phishing,phishtank,"Banco Santander, S.A.",,3,3
+random,train,phishing,phishtank,Bank Millennium,,1,1
+random,train,phishing,phishtank,Bank of America Corporation,,3,3
+random,train,phishing,phishtank,Binance,,2,2
+random,train,phishing,phishtank,Bradesco,,16,16
+random,train,phishing,phishtank,British Telecom,,4,3
+random,train,phishing,phishtank,Coinbase,,2,2
+random,train,phishing,phishtank,Comcast,,5,5
+random,train,phishing,phishtank,DHL,,2,2
+random,train,phishing,phishtank,Das kann Bank,,1,1
+random,train,phishing,phishtank,Development Bank of Singapore,,1,1
+random,train,phishing,phishtank,DocuSign,,5,5
+random,train,phishing,phishtank,Facebook,,9,9
+random,train,phishing,phishtank,Google,,2,2
+random,train,phishing,phishtank,HSBC Group,,1,1
+random,train,phishing,phishtank,Huntington National Bank,,1,1
+random,train,phishing,phishtank,Interactive Brokers,,3,3
+random,train,phishing,phishtank,Internal Revenue Service,,56,56
+random,train,phishing,phishtank,Intesa Sanpaolo,,2,2
+random,train,phishing,phishtank,JPMorgan Chase and Co.,,1,1
+random,train,phishing,phishtank,Mercari,,1,1
+random,train,phishing,phishtank,Microsoft,,36,36
+random,train,phishing,phishtank,Netflix,,14,14
+random,train,phishing,phishtank,Optus,,8,8
+random,train,phishing,phishtank,Orange,,1,1
+random,train,phishing,phishtank,Other,,3077,2937
+random,train,phishing,phishtank,PayPal,,4,4
+random,train,phishing,phishtank,Raiffeisen Bank,,1,1
+random,train,phishing,phishtank,RuneScape,,6,5
+random,train,phishing,phishtank,SociÃ©tÃ© GÃ©nÃ©rale,,4,4
+random,train,phishing,phishtank,Sumitomo Mitsui Banking Corporation,,3,3
+random,train,phishing,phishtank,Swiss Post,,1,1
+random,train,phishing,phishtank,The Brazilian Development Bank,,1,1
+random,train,phishing,phishtank,Twitter,,1,1
+random,train,phishing,phishtank,Visa,,1,1
+random,train,phishing,phishtank,Wells Fargo,,1,1
+random,train,phishing,phishtank,Westpac,,1,1
+random,train,phishing,phishtank,WhatsApp,,1,1
+random,train,phishing,phishtank,"eBay, Inc.",,3,3
+random,val,benign,majestic,benign,1-10000,1,1
+random,val,benign,majestic,benign,100001-1000000,556,556
+random,val,benign,majestic,benign,10001-100000,3,3
+random,val,benign,tranco,benign,1-10000,1220,1220
+random,val,benign,tranco,benign,100001-1000000,588,588
+random,val,benign,tranco,benign,10001-100000,626,626
+random,val,dga,dga_reimpl,banjori,,43,43
+random,val,dga,dga_reimpl,chinad,,80,80
+random,val,dga,dga_reimpl,corebot,,71,71
+random,val,dga,dga_reimpl,dircrypt,,90,90
+random,val,dga,dga_reimpl,ramdo,,66,66
+random,val,dga,dga_reimpl,simda,,76,76
+random,val,dga,dga_reimpl,symmi,,74,74
+random,val,dga,dga_reimpl,tinba,,76,76
+random,val,malware,urlhaus_mirror,unknown,,304,281
+random,val,phishing,openphish,unknown,,11,11
+random,val,phishing,phishtank,AT&amp;T,,3,3
+random,val,phishing,phishtank,Adobe,,5,5
+random,val,phishing,phishtank,Allegro,,67,63
+random,val,phishing,phishtank,Amazon.com,,16,16
+random,val,phishing,phishtank,Apple,,1,1
+random,val,phishing,phishtank,"Banco Santander, S.A.",,1,1
+random,val,phishing,phishtank,British Telecom,,2,2
+random,val,phishing,phishtank,Capitec Bank,,1,1
+random,val,phishing,phishtank,Coinbase,,1,1
+random,val,phishing,phishtank,Development Bank of Singapore,,1,1
+random,val,phishing,phishtank,DocuSign,,3,3
+random,val,phishing,phishtank,Facebook,,3,3
+random,val,phishing,phishtank,Google,,1,1
+random,val,phishing,phishtank,ING Direct,,1,1
+random,val,phishing,phishtank,Instagram,,1,1
+random,val,phishing,phishtank,Internal Revenue Service,,8,8
+random,val,phishing,phishtank,JPMorgan Chase and Co.,,1,1
+random,val,phishing,phishtank,La Banque Postale,,1,1
+random,val,phishing,phishtank,Mastercard,,1,1
+random,val,phishing,phishtank,Microsoft,,13,11
+random,val,phishing,phishtank,Netflix,,3,3
+random,val,phishing,phishtank,Optus,,2,2
+random,val,phishing,phishtank,Other,,797,692
+random,val,phishing,phishtank,PayPal,,1,1
+random,val,phishing,phishtank,SociÃ©tÃ© GÃ©nÃ©rale,,1,1
+random,val,phishing,phishtank,Swiss Post,,1,1
+random,val,phishing,phishtank,"eBay, Inc.",,1,1
+temporal,test,benign,majestic,benign,1-10000,1,1
+temporal,test,benign,majestic,benign,100001-1000000,778,778
+temporal,test,benign,majestic,benign,10001-100000,1,1
+temporal,test,benign,tranco,benign,1-10000,1618,1618
+temporal,test,benign,tranco,benign,100001-1000000,800,800
+temporal,test,benign,tranco,benign,10001-100000,793,793
+temporal,test,phishing,openphish,unknown,,121,119
+temporal,test,phishing,phishtank,AEON Card,,1,1
+temporal,test,phishing,phishtank,AT&amp;T,,6,6
+temporal,test,phishing,phishtank,Adobe,,14,13
+temporal,test,phishing,phishtank,Allegro,,476,434
+temporal,test,phishing,phishtank,Amazon.com,,71,70
+temporal,test,phishing,phishtank,American Express,,2,2
+temporal,test,phishing,phishtank,Apple,,8,8
+temporal,test,phishing,phishtank,"Banco Santander, S.A.",,3,3
+temporal,test,phishing,phishtank,Bank of America Corporation,,2,2
+temporal,test,phishing,phishtank,Binance,,1,1
+temporal,test,phishing,phishtank,Bradesco,,7,7
+temporal,test,phishing,phishtank,Coinbase,,1,1
+temporal,test,phishing,phishtank,Comcast,,7,7
+temporal,test,phishing,phishtank,DHL,,1,1
+temporal,test,phishing,phishtank,Delta Air Lines,,1,1
+temporal,test,phishing,phishtank,Development Bank of Singapore,,2,2
+temporal,test,phishing,phishtank,DocuSign,,5,5
+temporal,test,phishing,phishtank,Dropbox,,1,1
+temporal,test,phishing,phishtank,Facebook,,8,8
+temporal,test,phishing,phishtank,Google,,3,3
+temporal,test,phishing,phishtank,Hotmail,,1,1
+temporal,test,phishing,phishtank,Huntington National Bank,,1,1
+temporal,test,phishing,phishtank,Instagram,,1,1
+temporal,test,phishing,phishtank,Interactive Brokers,,4,4
+temporal,test,phishing,phishtank,Internal Revenue Service,,22,22
+temporal,test,phishing,phishtank,JPMorgan Chase and Co.,,1,1
+temporal,test,phishing,phishtank,La Banque Postale,,1,1
+temporal,test,phishing,phishtank,Mercari,,1,1
+temporal,test,phishing,phishtank,Microsoft,,20,20
+temporal,test,phishing,phishtank,Netflix,,15,15
+temporal,test,phishing,phishtank,Optus,,2,2
+temporal,test,phishing,phishtank,Other,,1052,1009
+temporal,test,phishing,phishtank,PayPal,,4,4
+temporal,test,phishing,phishtank,RuneScape,,5,4
+temporal,test,phishing,phishtank,SociÃ©tÃ© GÃ©nÃ©rale,,7,7
+temporal,test,phishing,phishtank,Sumitomo Mitsui Banking Corporation,,3,3
+temporal,test,phishing,phishtank,Swiss Post,,1,1
+temporal,test,phishing,phishtank,Visa,,1,1
+temporal,test,phishing,phishtank,Westpac,,1,1
+temporal,test,phishing,phishtank,WhatsApp,,1,1
+temporal,train,benign,majestic,benign,1-10000,2,2
+temporal,train,benign,majestic,benign,100001-1000000,2651,2651
+temporal,train,benign,majestic,benign,10001-100000,6,6
+temporal,train,benign,tranco,benign,1-10000,5126,5126
+temporal,train,benign,tranco,benign,100001-1000000,2612,2612
+temporal,train,benign,tranco,benign,10001-100000,2576,2576
+temporal,train,dga,dga_reimpl,banjori,,229,229
+temporal,train,dga,dga_reimpl,chinad,,341,341
+temporal,train,dga,dga_reimpl,corebot,,301,301
+temporal,train,dga,dga_reimpl,dircrypt,,329,329
+temporal,train,dga,dga_reimpl,ramdo,,314,314
+temporal,train,dga,dga_reimpl,simda,,324,324
+temporal,train,dga,dga_reimpl,symmi,,324,324
+temporal,train,dga,dga_reimpl,tinba,,332,332
+temporal,train,malware,urlhaus_mirror,unknown,,1425,1221
+temporal,train,phishing,phishtank,AEON Card,,1,1
+temporal,train,phishing,phishtank,AT&amp;T,,6,4
+temporal,train,phishing,phishtank,AbonnÃ© Free Mobile,,2,2
+temporal,train,phishing,phishtank,Adobe,,3,3
+temporal,train,phishing,phishtank,Allegro,,15,15
+temporal,train,phishing,phishtank,Amazon.com,,5,5
+temporal,train,phishing,phishtank,American Express,,4,4
+temporal,train,phishing,phishtank,Apple,,1,1
+temporal,train,phishing,phishtank,Bank Millennium,,1,1
+temporal,train,phishing,phishtank,Bank of America Corporation,,1,1
+temporal,train,phishing,phishtank,Binance,,1,1
+temporal,train,phishing,phishtank,Bradesco,,9,9
+temporal,train,phishing,phishtank,British Telecom,,4,3
+temporal,train,phishing,phishtank,Coinbase,,1,1
+temporal,train,phishing,phishtank,DHL,,1,1
+temporal,train,phishing,phishtank,Das kann Bank,,1,1
+temporal,train,phishing,phishtank,DocuSign,,1,1
+temporal,train,phishing,phishtank,Facebook,,4,4
+temporal,train,phishing,phishtank,Google,,1,1
+temporal,train,phishing,phishtank,HSBC Group,,1,1
+temporal,train,phishing,phishtank,Internal Revenue Service,,37,37
+temporal,train,phishing,phishtank,Intesa Sanpaolo,,2,2
+temporal,train,phishing,phishtank,JPMorgan Chase and Co.,,1,1
+temporal,train,phishing,phishtank,Microsoft,,22,22
+temporal,train,phishing,phishtank,Netflix,,5,5
+temporal,train,phishing,phishtank,Optus,,7,7
+temporal,train,phishing,phishtank,Orange,,1,1
+temporal,train,phishing,phishtank,Other,,2419,2300
+temporal,train,phishing,phishtank,PayPal,,1,1
+temporal,train,phishing,phishtank,Raiffeisen Bank,,1,1
+temporal,train,phishing,phishtank,RuneScape,,1,1
+temporal,train,phishing,phishtank,Sumitomo Mitsui Banking Corporation,,2,2
+temporal,train,phishing,phishtank,The Brazilian Development Bank,,1,1
+temporal,train,phishing,phishtank,Twitter,,1,1
+temporal,train,phishing,phishtank,Wells Fargo,,1,1
+temporal,train,phishing,phishtank,"eBay, Inc.",,3,3
+temporal,val,benign,majestic,benign,1-10000,1,1
+temporal,val,benign,majestic,benign,100001-1000000,556,556
+temporal,val,benign,majestic,benign,10001-100000,3,3
+temporal,val,benign,tranco,benign,1-10000,1220,1220
+temporal,val,benign,tranco,benign,100001-1000000,588,588
+temporal,val,benign,tranco,benign,10001-100000,626,626
+temporal,val,dga,dga_reimpl,banjori,,43,43
+temporal,val,dga,dga_reimpl,chinad,,80,80
+temporal,val,dga,dga_reimpl,corebot,,71,71
+temporal,val,dga,dga_reimpl,dircrypt,,90,90
+temporal,val,dga,dga_reimpl,ramdo,,66,66
+temporal,val,dga,dga_reimpl,simda,,76,76
+temporal,val,dga,dga_reimpl,symmi,,74,74
+temporal,val,dga,dga_reimpl,tinba,,76,76
+temporal,val,malware,urlhaus_mirror,unknown,,304,281
+temporal,val,phishing,phishtank,AT&amp;T,,2,2
+temporal,val,phishing,phishtank,Allegro,,6,6
+temporal,val,phishing,phishtank,Amazon.com,,1,1
+temporal,val,phishing,phishtank,Apple,,1,1
+temporal,val,phishing,phishtank,"Banco Santander, S.A.",,1,1
+temporal,val,phishing,phishtank,British Telecom,,2,2
+temporal,val,phishing,phishtank,Capitec Bank,,1,1
+temporal,val,phishing,phishtank,Coinbase,,1,1
+temporal,val,phishing,phishtank,Development Bank of Singapore,,1,1
+temporal,val,phishing,phishtank,DocuSign,,2,2
+temporal,val,phishing,phishtank,Facebook,,2,2
+temporal,val,phishing,phishtank,ING Direct,,1,1
+temporal,val,phishing,phishtank,Internal Revenue Service,,7,7
+temporal,val,phishing,phishtank,JPMorgan Chase and Co.,,1,1
+temporal,val,phishing,phishtank,Mastercard,,1,1
+temporal,val,phishing,phishtank,Microsoft,,8,7
+temporal,val,phishing,phishtank,Optus,,1,1
+temporal,val,phishing,phishtank,Other,,612,522
+temporal,val,phishing,phishtank,PayPal,,1,1
+temporal,val,phishing,phishtank,Swiss Post,,1,1
+temporal,val,phishing,phishtank,"eBay, Inc.",,1,1

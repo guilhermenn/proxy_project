@@ -1,0 +1,46 @@
+{
+  "built_utc": "2026-12-02T02:30:24.596353+00:00",
+  "mode": "quick",
+  "drops": {
+    "malicious_unparseable": 2,
+    "malicious_ip_literal": {
+      "phishtank": 60,
+      "urlhaus_mirror": 17040
+    },
+    "malicious_host_in_two_malicious_classes": 3,
+    "host_in_both_classes": 42,
+    "malicious_on_popular_platform": {
+      "openphish": 15,
+      "phishtank": 2855,
+      "urlhaus_mirror": 181
+    },
+    "benign_etld1_in_malicious": 0
+  },
+  "phishtank_available": true,
+  "guard_entries": 40682,
+  "tranco_list_id": "JZYLY",
+  "temporal_source": "phishtank.submission_time",
+  "temporal_cutoff_utc": "2026-06-18T20:10:20.200000+00:00",
+  "counts_by_class": {
+    "benign": 19958,
+    "phishing": 6000,
+    "dga": 5338,
+    "malware": 2130
+  },
+  "counts_by_source": {
+    "tranco": 15959,
+    "phishtank": 5879,
+    "dga_reimpl": 5338,
+    "majestic": 3999,
+    "urlhaus_mirror": 2130,
+    "openphish": 121
+  },
+  "n_total": 33426,
+  "n_etld1": 32731,
+  "class_ratio_benign_per_malicious": 1.481882981882982,
+  "heldout_families": [
+    "necurs",
+    "qakbot",
+    "suppobox"
+  ]
+}

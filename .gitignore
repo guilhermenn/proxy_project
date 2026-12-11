@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Dados brutos: baixados por run_all.py (URLs e SHA-256 em data/raw/manifest.json)
+data/raw/*
+!data/raw/manifest.json
+
+# Sistema / editores
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*

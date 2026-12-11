@@ -1,0 +1,115 @@
+# Configuração única dos experimentos (Unidade III).
+# Os blocos `quick` e `full` sobrescrevem os valores de `common` conforme o modo de run_all.py.
+
+common:
+  seed: 20261201
+  paths:
+    raw: data/raw
+    processed: data/processed
+    results: results
+    figures: figures
+    docs: docs
+    models: data/processed/models   # efetivo: data/processed/<modo>/models
+  sources:
+    tranco_id_url: https://tranco-list.eu/top-1m-id
+    tranco_download: https://tranco-list.eu/download/{list_id}/1000000
+    majestic: https://downloads.majestic.com/majestic_million.csv
+    phishtank: https://data.phishtank.com/data/online-valid.csv
+    openphish: https://openphish.com/feed.txt
+    # URLhaus oficial exige Auth-Key desde 21/10/2026; usa-se o espelho derivado do URLhaus (ver DIARIO.md).
+    urlhaus_mirror: https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt
+    urlhaus_api_csv: https://urlhaus-api.abuse.ch/v2/files/exports/{auth_key}/full.csv.zip
+    dga_repo: https://codeload.github.com/baderj/domain_generation_algorithms/zip/refs/heads/master
+  user_agent: proxyrf-research/1.0 (academic)
+  dataset:
+    rank_bands: [[1, 10000], [10001, 100000], [100001, 1000000]]
+    # fração do conjunto aleatório (por eTLD+1) destinada a validação e teste
+    val_frac: 0.15
+    test_frac: 0.20
+    # famílias de DGA reservadas inteiras para o teste (cenário 3)
+    dga_heldout_families: [necurs, qakbot, suppobox]
+  features:
+    # léxico: subcadeias de 4 a 12 letras com frequência de documento >= 10 nos benignos do treino
+    dictionary_min_len: 4
+    dictionary_max_len: 12
+    dictionary_min_df: 10
+  model:
+    grid:
+      n_estimators: [25, 50, 100, 200, 300]
+      max_depth: [10, 20, null]
+      max_features: [sqrt, log2]
+    cv_folds: 5
+    class_weight: balanced
+    latency_samples: 2000
+  policy:
+    budget_ms: 10.0
+    # alvo de bloqueios indevidos por página e n do artigo (pior caso), usado para calibrar tau na validação
+    max_false_blocks_per_page: 0.01
+    n_per_page_article: 28
+    cache_size: 10000
+  proxy:
+    host: 127.0.0.1
+    port: 8899
+    sinkhole_port: 8898
+    origin_port: 8897
+    mitm_port: 8896
+  modes: [direct, passthrough, rf_proba, rf_fast, rf_fast_cache, rf_budget_inline, rf_budget_failopen, rf_budget_failclosed, blocklist_static]
+  stats:
+    bootstrap: 10000
+    alpha: 0.05
+
+quick:
+  dataset:
+    benign_top: 8000          # Tranco 1..10k amostrados
+    benign_mid: 4000          # Tranco 10k..100k
+    benign_tail: 4000         # Tranco 100k..1M
+    benign_majestic: 4000
+    malicious_cap_per_class: 6000
+    dga_per_family: 500
+  model:
+    grid:
+      n_estimators: [25, 100]
+      max_depth: [20, null]
+      max_features: [sqrt]
+    cv_folds: 3
+    cv_max_samples: 20000
+    latency_samples: 300
+  e5:
+    runs: 2
+    warmup: 50
+    benign_requests: 400
+    malicious_requests: 200
+  e6:
+    pages: 20
+    page_timeout_s: 20
+  e8:
+    concurrency: [1, 4, 16]
+    requests_per_level: 300
+  e9:
+    budgets_ms: [0.25, 0.5, 1, 5, 10, 20]
+
+full:
+  dataset:
+    benign_top: 10000
+    benign_mid: 30000
+    benign_tail: 40000
+    benign_majestic: 20000
+    malicious_cap_per_class: 40000
+    dga_per_family: 4000
+  model:
+    cv_folds: 5
+    cv_max_samples: 60000
+    latency_samples: 2000
+  e5:
+    runs: 5
+    warmup: 200
+    benign_requests: 3000
+    malicious_requests: 1500
+  e6:
+    pages: 300
+    page_timeout_s: 25
+  e8:
+    concurrency: [1, 2, 4, 8, 16, 32, 64, 128]
+    requests_per_level: 1500
+  e9:
+    budgets_ms: [0.25, 0.5, 1, 5, 10, 20]

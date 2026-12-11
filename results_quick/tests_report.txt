@@ -1,0 +1,23 @@
+# pytest — 2026-12-02T02:36:28.477282+00:00
+# código de saída: 0
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: D:\seguranca de redes\proxy_project
+configfile: pyproject.toml
+collected 43 items
+
+tests\test_cache_policy.py ...........                                   [ 25%]
+tests\test_fastforest.py ....                                            [ 34%]
+tests\test_features.py ...........                                       [ 60%]
+tests\test_mitm_addon.py .....                                           [ 72%]
+tests\test_proxy_e2e.py .......                                          [ 88%]
+tests\test_safety_guard.py .....                                         [100%]
+
+============================= slowest 5 durations =============================
+2.79s call     tests/test_mitm_addon.py::test_mitmdump_smoke
+0.20s call     tests/test_fastforest.py::test_rf_equivalence_10k[None-sqrt]
+0.19s setup    tests/test_cache_policy.py::test_cache_mode_hits
+0.19s call     tests/test_fastforest.py::test_rf_equivalence_10k[10-log2]
+0.17s call     tests/test_cache_policy.py::test_failclosed_on_slow_inference
+============================= 43 passed in 4.32s ==============================

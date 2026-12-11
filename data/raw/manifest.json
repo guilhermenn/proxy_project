@@ -1,0 +1,51 @@
+{
+  "tranco": {
+    "url": "https://tranco-list.eu/download/JZYLY/1000000",
+    "file": "tranco/tranco_JZYLY.csv",
+    "downloaded_utc": "2026-12-02T01:38:56.058547+00:00",
+    "bytes": 22690241,
+    "sha256": "44955d9238d32efe256b7f861233aa68981d6db249304063b768cbfc9b447155",
+    "terms": "Tranco: uso acadêmico livre; citar Le Pochat et al. (2019) e o ID da lista.",
+    "list_id": "JZYLY"
+  },
+  "majestic": {
+    "url": "https://downloads.majestic.com/majestic_million.csv",
+    "file": "majestic/majestic_million.csv",
+    "downloaded_utc": "2026-12-02T01:39:00.196209+00:00",
+    "bytes": 80247898,
+    "sha256": "f0827c2df6d105b674a95237a15f53571168bb33aa987364cbe3d2a80a737f8f",
+    "terms": "Majestic Million: licença CC BY 3.0 (atribuição à Majestic)."
+  },
+  "phishtank": {
+    "url": "https://data.phishtank.com/data/online-valid.csv",
+    "file": "phishtank/verified_online.csv",
+    "downloaded_utc": "2026-12-02T02:23:05.505398+00:00",
+    "bytes": 8122917,
+    "sha256": "a16928de4b31e628d5678da329baaeb6834cbee0111f996ef101d83d7d59f8f8",
+    "terms": "PhishTank: dados livres para uso não comercial; download sem chave sujeito a limite de taxa."
+  },
+  "openphish": {
+    "url": "https://openphish.com/feed.txt",
+    "file": "openphish/feed.txt",
+    "downloaded_utc": "2026-12-02T01:39:02.163250+00:00",
+    "bytes": 15531,
+    "sha256": "d0527a148e0ccabd6dd16ef2c9a41adf9db55aaf3cf158ac1728791e8b09fb61",
+    "terms": "OpenPhish feed comunitário: uso não comercial; sem histórico."
+  },
+  "urlhaus_mirror": {
+    "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-domains.txt",
+    "file": "urlhaus_mirror/urlhaus-filter-domains.txt",
+    "downloaded_utc": "2026-12-02T01:39:03.175737+00:00",
+    "bytes": 292476,
+    "sha256": "7332050f41758cdb4805d7ec48f2261566d68a021b66e7eaeeef08e1a27800a6",
+    "terms": "malware-filter/urlhaus-filter (derivado do URLhaus, abuse.ch, CC0); espelho sem datas."
+  },
+  "dga_repo": {
+    "url": "https://codeload.github.com/baderj/domain_generation_algorithms/zip/refs/heads/master",
+    "file": "dga_repo/domain_generation_algorithms-master.zip",
+    "downloaded_utc": "2026-12-02T01:39:04.449609+00:00",
+    "bytes": 6647767,
+    "sha256": "423986135431c1bc8934c1ed0732459fb5be5324f728268866965b8e3a29d3b7",
+    "terms": "baderj/domain_generation_algorithms (GitHub); código lido apenas como referência, não executado."
+  }
+}
